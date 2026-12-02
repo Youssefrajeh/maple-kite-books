@@ -49,6 +49,12 @@ export default async function BookPage({ params }: { params: Promise<{ slug: str
             <p className="muted small">Instant download after payment. Print on letter or A4 paper.</p>
           </div>
         </div>
+        {product.sample && (
+          <div className="sample">
+            <h2>Look inside</h2>
+            <img src={product.sample} alt={`A sample page from ${product.title}`} width={935} height={1210} />
+          </div>
+        )}
       </div>
     </section>
   );

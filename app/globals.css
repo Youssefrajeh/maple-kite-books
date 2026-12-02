@@ -192,3 +192,10 @@ h3 { font-size: 1.2rem; }
 .coming-soon { background: #fff; border-radius: var(--radius); padding: 32px; box-shadow: 0 4px 0 var(--line); margin-top: 16px; }
 .coming-soon h2 { margin-bottom: 8px; }
 .coming-soon p { margin: 0; }
+
+/* Real cover images and sample page */
+.book-cover-img { width: 100%; height: auto; aspect-ratio: 935 / 1210; object-fit: cover; border-radius: 10px; box-shadow: 0 6px 14px rgba(30,42,68,0.15); background: #fff; }
+.book-detail > .book-cover-img { flex: 0 1 380px; max-width: 380px; }
+.cart-thumb .book-cover-img { border-radius: 4px; }
+.sample { margin-top: 48px; }
+.sample img { width: min(520px, 100%); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 6px 14px rgba(30,42,68,0.12); background: #fff; }
