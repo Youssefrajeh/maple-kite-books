@@ -41,23 +41,7 @@ export const CATEGORIES: { id: Category; name: string; blurb: string }[] = [
 //   file: "arabic-alphabet-tracing.pdf", // put the PDF in /private-files
 //   featured: true,
 // },
-export const PRODUCTS: Product[] = [
-  // TEMPORARY test book for checking Stripe checkout. Delete before launch.
-  {
-    slug: "test-book",
-    title: "Test Book",
-    subtitle: "Checkout test",
-    category: "coloring",
-    ages: "3–6",
-    pages: 2,
-    price: 100,
-    description: "A temporary item for testing payments and downloads. Not a real book.",
-    highlights: ["2-page test PDF", "Used to test Stripe checkout"],
-    cover: { bg: "#F5B82E", accent: "#1E2A44" },
-    file: "test-book.pdf",
-    featured: true,
-  },
-];
+export const PRODUCTS: Product[] = [];
 
 export function getProduct(slug: string): Product | undefined {
   return PRODUCTS.find((p) => p.slug === slug);
